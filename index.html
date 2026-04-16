@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <h1 class="titulo">🍽️ Receitinhas do Jão</h1>
+
+<input type="text" id="busca" placeholder="🔎 Buscar receita..." onkeyup="buscarReceita()">
+
+<div class="container" id="cards"></div>
+
+<div id="receita" class="hidden receita-box">
+  <h2 id="nome"></h2>
+
+  <div class="info">
+    <p>⏱ <span id="tempo"></span></p>
+    <p>🍽 <span id="porcoes"></span></p>
+    <p>📊 <span id="dificuldade"></span></p>
+  </div>
+
+  <button onclick="toggle('ingredientes')">📋 Ingredientes</button>
+  <ul id="ingredientes" class="hidden"></ul>
+
+  <button onclick="toggle('preparo')">👨‍🍳 Modo de Preparo</button>
+  <ol id="preparo" class="hidden"></ol>
+
+  <h3>🥗 Tabela Nutricional</h3>
+  <table id="tabela"></table>
+
+  <button onclick="voltar()" class="voltar">⬅ Voltar</button>
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
